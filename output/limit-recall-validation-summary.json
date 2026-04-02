@@ -1,0 +1,336 @@
+{
+  "source_files": {
+    "baseline": "/Users/mh/Projects/bitnet_usecase/output/baselines/2026-03-30-limit-results.json",
+    "recall_union_3seed": "/Users/mh/Projects/bitnet_usecase/output/limit-results-recall-union-3seed.json",
+    "recall_union_5seed": "/Users/mh/Projects/bitnet_usecase/output/limit-results-recall-union-5seed.json"
+  },
+  "recommended_recall_preset": {
+    "max_tokens": 256,
+    "temperature": 0.15,
+    "top_p": 0.9,
+    "xtc_probability": 0.15,
+    "xtc_threshold": 0.1,
+    "aggregation": "union"
+  },
+  "sample_budgets_tested": {
+    "three_seed": [
+      3,
+      23,
+      29
+    ],
+    "five_seed": [
+      3,
+      5,
+      13,
+      23,
+      29
+    ]
+  },
+  "cross_case_findings": {
+    "same_label_and_tag_sets_between_3_and_5_seed": true,
+    "items_with_new_tags_vs_baseline_3seed": {
+      "security-synonym-1": [
+        "vulnerability"
+      ],
+      "finance-abstract-1": [
+        "guidance"
+      ],
+      "security-noisy-1": [
+        "vulnerability"
+      ]
+    },
+    "items_with_new_tags_vs_baseline_5seed": {
+      "security-synonym-1": [
+        "vulnerability"
+      ],
+      "finance-abstract-1": [
+        "guidance"
+      ],
+      "security-noisy-1": [
+        "vulnerability"
+      ]
+    },
+    "items_with_new_labels_vs_baseline_3seed": {},
+    "items_with_new_labels_vs_baseline_5seed": {}
+  },
+  "per_item": [
+    {
+      "id": "mixed-domain-1",
+      "baseline": {
+        "labels": [
+          "sports"
+        ],
+        "tags": [
+          "match-preview",
+          "injury"
+        ],
+        "keywords": [
+          "record sponsorship revenue",
+          "calf injury",
+          "derby",
+          "manager",
+          "lineup"
+        ]
+      },
+      "recall_union_3seed": {
+        "labels": [
+          "sports"
+        ],
+        "tags": [
+          "injury",
+          "match-preview"
+        ],
+        "keywords": [
+          "derby",
+          "lineup",
+          "calf injury",
+          "manager",
+          "sponsorship",
+          "sponsorship revenue"
+        ],
+        "label_votes": {
+          "general": 1,
+          "sports": 2
+        },
+        "tag_votes": {
+          "injury": 2,
+          "match-preview": 2
+        }
+      },
+      "recall_union_5seed": {
+        "labels": [
+          "sports"
+        ],
+        "tags": [
+          "match-preview",
+          "injury"
+        ],
+        "keywords": [
+          "calf injury",
+          "derby",
+          "lineup",
+          "sponsorship revenue",
+          "manager",
+          "sponsorship"
+        ],
+        "label_votes": {
+          "general": 1,
+          "sports": 4
+        },
+        "tag_votes": {
+          "injury": 3,
+          "match-preview": 4
+        }
+      },
+      "changes_vs_baseline": {
+        "labels_added_3seed": [],
+        "labels_added_5seed": [],
+        "tags_added_3seed": [],
+        "tags_added_5seed": []
+      }
+    },
+    {
+      "id": "security-synonym-1",
+      "baseline": {
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "keywords": [
+          "emergency update",
+          "zero-day flaw",
+          "customer edge gateways"
+        ]
+      },
+      "recall_union_3seed": {
+        "labels": [
+          "security"
+        ],
+        "tags": [
+          "vulnerability"
+        ],
+        "keywords": [
+          "zero-day flaw",
+          "attackers",
+          "customer edge gateways",
+          "emergency update"
+        ],
+        "label_votes": {
+          "security": 3
+        },
+        "tag_votes": {
+          "vulnerability": 3
+        }
+      },
+      "recall_union_5seed": {
+        "labels": [
+          "security"
+        ],
+        "tags": [
+          "vulnerability"
+        ],
+        "keywords": [
+          "zero-day flaw",
+          "customer edge gateways",
+          "attackers",
+          "emergency update"
+        ],
+        "label_votes": {
+          "security": 5
+        },
+        "tag_votes": {
+          "vulnerability": 5
+        }
+      },
+      "changes_vs_baseline": {
+        "labels_added_3seed": [],
+        "labels_added_5seed": [],
+        "tags_added_3seed": [
+          "vulnerability"
+        ],
+        "tags_added_5seed": [
+          "vulnerability"
+        ]
+      }
+    },
+    {
+      "id": "finance-abstract-1",
+      "baseline": {
+        "labels": [
+          "finance"
+        ],
+        "tags": [
+          "earnings"
+        ],
+        "keywords": [
+          "share repurchase plan",
+          "margin improvement",
+          "europe"
+        ]
+      },
+      "recall_union_3seed": {
+        "labels": [
+          "finance"
+        ],
+        "tags": [
+          "earnings",
+          "guidance"
+        ],
+        "keywords": [
+          "share repurchase plan",
+          "margin improvement",
+          "next quarter"
+        ],
+        "label_votes": {
+          "finance": 3
+        },
+        "tag_votes": {
+          "earnings": 3,
+          "guidance": 2
+        }
+      },
+      "recall_union_5seed": {
+        "labels": [
+          "finance"
+        ],
+        "tags": [
+          "earnings",
+          "guidance"
+        ],
+        "keywords": [
+          "margin improvement",
+          "share repurchase plan",
+          "next quarter",
+          "share repurchase"
+        ],
+        "label_votes": {
+          "finance": 5
+        },
+        "tag_votes": {
+          "earnings": 5,
+          "guidance": 3
+        }
+      },
+      "changes_vs_baseline": {
+        "labels_added_3seed": [],
+        "labels_added_5seed": [],
+        "tags_added_3seed": [
+          "guidance"
+        ],
+        "tags_added_5seed": [
+          "guidance"
+        ]
+      }
+    },
+    {
+      "id": "security-noisy-1",
+      "baseline": {
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "keywords": [
+          "exposed customer token",
+          "internal systems"
+        ]
+      },
+      "recall_union_3seed": {
+        "labels": [
+          "security"
+        ],
+        "tags": [
+          "vulnerability"
+        ],
+        "keywords": [
+          "internal systems",
+          "exposed customer token",
+          "overnight patch rollout"
+        ],
+        "label_votes": {
+          "security": 3
+        },
+        "tag_votes": {
+          "vulnerability": 3
+        }
+      },
+      "recall_union_5seed": {
+        "labels": [
+          "security"
+        ],
+        "tags": [
+          "vulnerability"
+        ],
+        "keywords": [
+          "internal systems",
+          "exposed customer token",
+          "overnight patch rollout"
+        ],
+        "label_votes": {
+          "security": 5
+        },
+        "tag_votes": {
+          "vulnerability": 5
+        }
+      },
+      "changes_vs_baseline": {
+        "labels_added_3seed": [],
+        "labels_added_5seed": [],
+        "tags_added_3seed": [
+          "vulnerability"
+        ],
+        "tags_added_5seed": [
+          "vulnerability"
+        ]
+      }
+    }
+  ],
+  "recommendation": {
+    "preferred_mode": "recall_union_3seed",
+    "reason": "It matched the 5-seed run on label/tag sets for all four limit cases while using fewer generations.",
+    "remaining_limitations": [
+      "mixed-domain-1 still did not recover the finance label.",
+      "security-noisy-1 still did not emit breach.",
+      "finance-abstract-1 still keeps earnings alongside guidance."
+    ]
+  }
+}

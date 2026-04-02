@@ -1,0 +1,81 @@
+[
+  {
+    "id": "mixed-domain-1",
+    "labels": [
+      "sports"
+    ],
+    "tags": [
+      "match-preview",
+      "injury"
+    ],
+    "confidence": "high",
+    "keywords": [
+      "record sponsorship revenue",
+      "calf injury",
+      "derby",
+      "manager",
+      "lineup"
+    ],
+    "summary": "The club reported record sponsorship revenue but will miss a derby due to a calf injury.",
+    "rationale": "The content discusses a sports event (record sponsorship revenue) and a related injury (calf injury) affecting the team's lineup.",
+    "evidence": [
+      "The club posted record sponsorship revenue on Tuesday.",
+      "The captain will miss Saturday's derby with a calf injury."
+    ]
+  },
+  {
+    "id": "security-synonym-1",
+    "labels": [
+      "security"
+    ],
+    "tags": [],
+    "confidence": "high",
+    "keywords": [
+      "emergency update",
+      "zero-day flaw",
+      "customer edge gateways"
+    ],
+    "summary": "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.",
+    "rationale": "The content discusses a zero-day flaw in a security context, which is a specific type of vulnerability.",
+    "evidence": [
+      "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+    ]
+  },
+  {
+    "id": "finance-abstract-1",
+    "labels": [
+      "finance"
+    ],
+    "tags": [
+      "earnings"
+    ],
+    "confidence": "high",
+    "keywords": [
+      "share repurchase plan",
+      "margin improvement",
+      "europe"
+    ],
+    "summary": "The board expanded its share repurchase plan and projected margin improvement for the next quarter.",
+    "rationale": "The content discusses a financial decision related to share repurchase and margin improvement, which are finance-related topics.",
+    "evidence": [
+      "The board expanded its share repurchase plan and projected margin improvement for next quarter despite softer demand in Europe."
+    ]
+  },
+  {
+    "id": "security-noisy-1",
+    "labels": [
+      "security"
+    ],
+    "tags": [],
+    "confidence": "high",
+    "keywords": [
+      "exposed customer token",
+      "internal systems"
+    ],
+    "summary": "The company disclosed an exposed customer token used to access internal systems, leading to a patch rollout.",
+    "rationale": "The content mentions an exposed customer token used to access internal systems, indicating a security vulnerability.",
+    "evidence": [
+      "During the town hall the company discussed cafeteria changes, office parking, and volunteer events before admitting that an exposed customer token had been used to access internal systems, prompting an overnight patch rollout."
+    ]
+  }
+]

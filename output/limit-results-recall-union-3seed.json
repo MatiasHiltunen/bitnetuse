@@ -1,0 +1,169 @@
+[
+  {
+    "id": "mixed-domain-1",
+    "labels": [
+      "sports"
+    ],
+    "tags": [
+      "injury",
+      "match-preview"
+    ],
+    "confidence": "high",
+    "keywords": [
+      "derby",
+      "lineup",
+      "calf injury",
+      "manager",
+      "sponsorship",
+      "sponsorship revenue"
+    ],
+    "summary": "The club's captain will miss the derby due to a calf injury.",
+    "rationale": "The content mentions a sports event (derby) and an injury affecting the team.",
+    "evidence": [
+      "The club posted record sponsorship revenue on Tuesday.",
+      "The captain will miss Saturday's derby with a calf injury."
+    ],
+    "sample_count": 3,
+    "sample_seeds": [
+      3,
+      23,
+      29
+    ],
+    "aggregation": "union",
+    "label_votes": {
+      "general": 1,
+      "sports": 2
+    },
+    "tag_votes": {
+      "injury": 2,
+      "match-preview": 2
+    },
+    "keyword_votes": {
+      "calf injury": 3,
+      "derby": 3,
+      "lineup": 3,
+      "manager": 1,
+      "record sponsorship revenue": 1,
+      "sponsorship": 1,
+      "sponsorship revenue": 1
+    }
+  },
+  {
+    "id": "security-synonym-1",
+    "labels": [
+      "security"
+    ],
+    "tags": [
+      "vulnerability"
+    ],
+    "confidence": "high",
+    "keywords": [
+      "zero-day flaw",
+      "attackers",
+      "customer edge gateways",
+      "emergency update"
+    ],
+    "summary": "Engineers shipped an emergency update after researchers found a zero-day flaw.",
+    "rationale": "The content discusses a zero-day flaw, which is a type of vulnerability.",
+    "evidence": [
+      "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+    ],
+    "sample_count": 3,
+    "sample_seeds": [
+      3,
+      23,
+      29
+    ],
+    "aggregation": "union",
+    "label_votes": {
+      "security": 3
+    },
+    "tag_votes": {
+      "vulnerability": 3
+    },
+    "keyword_votes": {
+      "attackers": 2,
+      "customer edge gateways": 2,
+      "emergency update": 1,
+      "zero-day flaw": 3
+    }
+  },
+  {
+    "id": "finance-abstract-1",
+    "labels": [
+      "finance"
+    ],
+    "tags": [
+      "earnings",
+      "guidance"
+    ],
+    "confidence": "high",
+    "keywords": [
+      "share repurchase plan",
+      "margin improvement",
+      "next quarter"
+    ],
+    "summary": "The board expanded its share repurchase plan and projected margin improvement for the next quarter.",
+    "rationale": "The content mentions a share repurchase plan and margin improvement, which are financial activities.",
+    "evidence": [
+      "The board expanded its share repurchase plan and projected margin improvement for next quarter."
+    ],
+    "sample_count": 3,
+    "sample_seeds": [
+      3,
+      23,
+      29
+    ],
+    "aggregation": "union",
+    "label_votes": {
+      "finance": 3
+    },
+    "tag_votes": {
+      "earnings": 3,
+      "guidance": 2
+    },
+    "keyword_votes": {
+      "margin improvement": 2,
+      "next quarter": 1,
+      "share repurchase plan": 3
+    }
+  },
+  {
+    "id": "security-noisy-1",
+    "labels": [
+      "security"
+    ],
+    "tags": [
+      "vulnerability"
+    ],
+    "confidence": "high",
+    "keywords": [
+      "internal systems",
+      "exposed customer token",
+      "overnight patch rollout"
+    ],
+    "summary": "The company disclosed an exposed customer token used to access internal systems, leading to a vulnerability patch.",
+    "rationale": "The content mentions an exposed customer token used to access internal systems, indicating a security vulnerability.",
+    "evidence": [
+      "exposed customer token used to access internal systems"
+    ],
+    "sample_count": 3,
+    "sample_seeds": [
+      3,
+      23,
+      29
+    ],
+    "aggregation": "union",
+    "label_votes": {
+      "security": 3
+    },
+    "tag_votes": {
+      "vulnerability": 3
+    },
+    "keyword_votes": {
+      "exposed customer token": 3,
+      "internal systems": 3,
+      "overnight patch rollout": 1
+    }
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "task": "Assign up to two domain labels, up to four precise tags, and up to six keywords to each content item.",
+  "instructions": [
+    "Prefer explicit evidence from the content.",
+    "Do not infer topics that are not directly supported by the text.",
+    "Use the most specific allowed tags that fit.",
+    "Use keywords that would help someone quickly index the content."
+  ],
+  "max_labels": 2,
+  "max_tags": 4,
+  "max_keywords": 6,
+  "fallback_label": "general",
+  "labels": [
+    {
+      "name": "finance",
+      "description": "Company earnings, revenue, guidance, markets, or corporate performance."
+    },
+    {
+      "name": "sports",
+      "description": "Teams, matches, players, coaching decisions, or injuries."
+    },
+    {
+      "name": "security",
+      "description": "Cybersecurity incidents, patches, exploits, breaches, or vulnerabilities."
+    },
+    {
+      "name": "general",
+      "description": "Use only when none of the other labels clearly fit."
+    }
+  ],
+  "tags": [
+    {
+      "name": "earnings",
+      "description": "Quarterly results, EPS, revenue, margins, or analyst expectations."
+    },
+    {
+      "name": "guidance",
+      "description": "Forward outlook, revised expectations, or forecasts."
+    },
+    {
+      "name": "injury",
+      "description": "Player availability, health, or return timelines."
+    },
+    {
+      "name": "match-preview",
+      "description": "Upcoming game, lineup, tactical setup, or pre-match discussion."
+    },
+    {
+      "name": "breach",
+      "description": "Compromise, exposed data, or stolen credentials."
+    },
+    {
+      "name": "vulnerability",
+      "description": "Security flaw, exploit, CVE, zero-day, or emergency patch."
+    }
+  ]
+}

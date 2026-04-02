@@ -1,0 +1,1834 @@
+{
+  "target": {
+    "name": "security-synonym-focused-xtc-neighborhood",
+    "item_id": "security-synonym-1",
+    "criteria_file": "/Users/mh/Projects/bitnet_usecase/testdata/criteria-multilabel.json",
+    "batch_file": "/Users/mh/Projects/bitnet_usecase/testdata/limit-cases.jsonl",
+    "expected_labels": [
+      "security"
+    ],
+    "expected_tags": [
+      "vulnerability"
+    ],
+    "expected_keywords": [
+      "zero-day flaw"
+    ]
+  },
+  "summary": {
+    "num_param_combos": 14,
+    "num_runs": 40,
+    "best_score": 100.0,
+    "best_params": {
+      "max_tokens": 256,
+      "temperature": 0.15,
+      "top_p": 0.9,
+      "min_p": 0.0,
+      "min_tokens_to_keep": 1,
+      "top_k": 0,
+      "xtc_probability": 0.25,
+      "xtc_threshold": 0.1
+    },
+    "best_result": {
+      "id": "security-synonym-1",
+      "labels": [
+        "security"
+      ],
+      "tags": [
+        "vulnerability"
+      ],
+      "confidence": "high",
+      "keywords": [
+        "emergency update",
+        "zero-day flaw"
+      ],
+      "summary": "Engineers shipped an emergency update after a zero-day flaw was discovered.",
+      "rationale": "The content describes a cybersecurity incident involving a zero-day flaw.",
+      "evidence": [
+        "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+      ]
+    }
+  },
+  "runs": [
+    {
+      "combo_index": 3,
+      "seed": 29,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.15,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.25,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 5.634,
+      "score": {
+        "total_score": 100.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [
+          "vulnerability"
+        ],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [
+          "vulnerability"
+        ],
+        "confidence": "high",
+        "keywords": [
+          "emergency update",
+          "zero-day flaw"
+        ],
+        "summary": "Engineers shipped an emergency update after a zero-day flaw was discovered.",
+        "rationale": "The content describes a cybersecurity incident involving a zero-day flaw.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\"],\n  \"tags\": [\"vulnerability\", \"zero-day flaw\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"emergency update\", \"zero-day flaw\"],\n  \"summary\": \"Engineers shipped an emergency update after a zero-day flaw was discovered.\",\n  \"rationale\": \"The content describes a cybersecurity incident involving a zero-day flaw.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 4,
+      "seed": 29,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.15,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.35,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 5.779,
+      "score": {
+        "total_score": 100.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [
+          "vulnerability"
+        ],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [
+          "vulnerability"
+        ],
+        "confidence": "high",
+        "keywords": [
+          "security",
+          "vulnerability",
+          "zero-day",
+          "flaw"
+        ],
+        "summary": "A zero-day flaw in customer edge gateways has been patched by engineers.",
+        "rationale": "The content clearly mentions a vulnerability and a zero-day flaw in the security context.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\"],\n  \"tags\": [\"vulnerability\", \"zero-day flaw\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"security\", \"vulnerability\", \"zero-day\", \"flaw\"],\n  \"summary\": \"A zero-day flaw in customer edge gateways has been patched by engineers.\",\n  \"rationale\": \"The content clearly mentions a vulnerability and a zero-day flaw in the security context.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 2,
+      "seed": 29,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.15,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.15,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 5.849,
+      "score": {
+        "total_score": 100.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [
+          "vulnerability"
+        ],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [
+          "vulnerability"
+        ],
+        "confidence": "high",
+        "keywords": [
+          "emergency update",
+          "zero-day flaw"
+        ],
+        "summary": "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.",
+        "rationale": "The content discusses a zero-day vulnerability found by researchers and the subsequent emergency update deployed by engineers.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\"],\n  \"tags\": [\"vulnerability\", \"zero-day flaw\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"emergency update\", \"zero-day flaw\"],\n  \"summary\": \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\",\n  \"rationale\": \"The content discusses a zero-day vulnerability found by researchers and the subsequent emergency update deployed by engineers.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 5,
+      "seed": 29,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.2,
+        "top_p": 0.85,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.25,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 5.658,
+      "score": {
+        "total_score": 100.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [
+          "vulnerability"
+        ],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [
+          "vulnerability"
+        ],
+        "confidence": "high",
+        "keywords": [
+          "emergency update",
+          "zero-day flaw"
+        ],
+        "summary": "Engineers shipped an emergency update after a zero-day flaw was discovered.",
+        "rationale": "The content describes a cybersecurity incident involving a zero-day flaw.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\"],\n  \"tags\": [\"vulnerability\", \"zero-day flaw\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"emergency update\", \"zero-day flaw\"],\n  \"summary\": \"Engineers shipped an emergency update after a zero-day flaw was discovered.\",\n  \"rationale\": \"The content describes a cybersecurity incident involving a zero-day flaw.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 8,
+      "seed": 29,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.25,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 5.635,
+      "score": {
+        "total_score": 100.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [
+          "vulnerability"
+        ],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [
+          "vulnerability"
+        ],
+        "confidence": "high",
+        "keywords": [
+          "emergency update",
+          "zero-day flaw"
+        ],
+        "summary": "Engineers shipped an emergency update after a zero-day flaw was discovered.",
+        "rationale": "The content describes a cybersecurity incident involving a zero-day flaw.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\"],\n  \"tags\": [\"vulnerability\", \"zero-day flaw\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"emergency update\", \"zero-day flaw\"],\n  \"summary\": \"Engineers shipped an emergency update after a zero-day flaw was discovered.\",\n  \"rationale\": \"The content describes a cybersecurity incident involving a zero-day flaw.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 7,
+      "seed": 29,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.25,
+        "xtc_threshold": 0.05
+      },
+      "elapsed_seconds": 5.66,
+      "score": {
+        "total_score": 100.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [
+          "vulnerability"
+        ],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [
+          "vulnerability"
+        ],
+        "confidence": "high",
+        "keywords": [
+          "emergency update",
+          "zero-day flaw"
+        ],
+        "summary": "Engineers shipped an emergency update after a zero-day flaw was discovered.",
+        "rationale": "The content directly mentions a zero-day flaw which is a security vulnerability.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\"],\n  \"tags\": [\"vulnerability\", \"zero-day flaw\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"emergency update\", \"zero-day flaw\"],\n  \"summary\": \"Engineers shipped an emergency update after a zero-day flaw was discovered.\",\n  \"rationale\": \"The content directly mentions a zero-day flaw which is a security vulnerability.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 9,
+      "seed": 29,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.25,
+        "xtc_threshold": 0.15
+      },
+      "elapsed_seconds": 5.774,
+      "score": {
+        "total_score": 100.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [
+          "vulnerability"
+        ],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [
+          "vulnerability"
+        ],
+        "confidence": "high",
+        "keywords": [
+          "emergency update",
+          "zero-day flaw"
+        ],
+        "summary": "Engineers shipped an emergency update after finding a zero-day flaw.",
+        "rationale": "The content discusses an emergency update due to a zero-day flaw found by researchers.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\"],\n  \"tags\": [\"vulnerability\", \"zero-day flaw\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"emergency update\", \"zero-day flaw\"],\n  \"summary\": \"Engineers shipped an emergency update after finding a zero-day flaw.\",\n  \"rationale\": \"The content discusses an emergency update due to a zero-day flaw found by researchers.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 6,
+      "seed": 29,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.15,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 5.852,
+      "score": {
+        "total_score": 100.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [
+          "vulnerability"
+        ],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [
+          "vulnerability"
+        ],
+        "confidence": "high",
+        "keywords": [
+          "emergency update",
+          "zero-day flaw"
+        ],
+        "summary": "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.",
+        "rationale": "The content discusses a zero-day vulnerability found by researchers and the subsequent emergency update deployed by engineers.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\"],\n  \"tags\": [\"vulnerability\", \"zero-day flaw\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"emergency update\", \"zero-day flaw\"],\n  \"summary\": \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\",\n  \"rationale\": \"The content discusses a zero-day vulnerability found by researchers and the subsequent emergency update deployed by engineers.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 10,
+      "seed": 29,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.35,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 6.016,
+      "score": {
+        "total_score": 100.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [
+          "vulnerability"
+        ],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [
+          "vulnerability"
+        ],
+        "confidence": "high",
+        "keywords": [
+          "security",
+          "vulnerability",
+          "zero-day",
+          "flaw"
+        ],
+        "summary": "A zero-day flaw in customer edge gateways has been patched by engineers.",
+        "rationale": "The content clearly mentions a vulnerability and a zero-day flaw in the security context.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\"],\n  \"tags\": [\"vulnerability\", \"zero-day flaw\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"security\", \"vulnerability\", \"zero-day\", \"flaw\"],\n  \"summary\": \"A zero-day flaw in customer edge gateways has been patched by engineers.\",\n  \"rationale\": \"The content clearly mentions a vulnerability and a zero-day flaw in the security context.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 11,
+      "seed": 29,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.2,
+        "top_p": 0.95,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.25,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 6.001,
+      "score": {
+        "total_score": 100.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [
+          "vulnerability"
+        ],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [
+          "vulnerability"
+        ],
+        "confidence": "high",
+        "keywords": [
+          "emergency update",
+          "zero-day flaw"
+        ],
+        "summary": "Engineers shipped an emergency update after a zero-day flaw was discovered.",
+        "rationale": "The content describes a cybersecurity incident involving a zero-day flaw.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\"],\n  \"tags\": [\"vulnerability\", \"zero-day flaw\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"emergency update\", \"zero-day flaw\"],\n  \"summary\": \"Engineers shipped an emergency update after a zero-day flaw was discovered.\",\n  \"rationale\": \"The content describes a cybersecurity incident involving a zero-day flaw.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 13,
+      "seed": 29,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.25,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.25,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 6.045,
+      "score": {
+        "total_score": 100.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [
+          "vulnerability"
+        ],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [
+          "vulnerability"
+        ],
+        "confidence": "high",
+        "keywords": [
+          "emergency update",
+          "zero-day flaw"
+        ],
+        "summary": "Engineers shipped an emergency update after a zero-day flaw was discovered.",
+        "rationale": "The content describes a cybersecurity incident involving a zero-day flaw.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\"],\n  \"tags\": [\"vulnerability\", \"zero-day flaw\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"emergency update\", \"zero-day flaw\"],\n  \"summary\": \"Engineers shipped an emergency update after a zero-day flaw was discovered.\",\n  \"rationale\": \"The content describes a cybersecurity incident involving a zero-day flaw.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 14,
+      "seed": 29,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.25,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.35,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 6.114,
+      "score": {
+        "total_score": 100.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [
+          "vulnerability"
+        ],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [
+          "vulnerability"
+        ],
+        "confidence": "high",
+        "keywords": [
+          "security",
+          "vulnerability",
+          "zero-day",
+          "flaw"
+        ],
+        "summary": "A zero-day flaw in customer edge gateways has been patched by engineers.",
+        "rationale": "The content clearly mentions a vulnerability and a zero-day flaw in the security context.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\"],\n  \"tags\": [\"vulnerability\", \"zero-day flaw\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"security\", \"vulnerability\", \"zero-day\", \"flaw\"],\n  \"summary\": \"A zero-day flaw in customer edge gateways has been patched by engineers.\",\n  \"rationale\": \"The content clearly mentions a vulnerability and a zero-day flaw in the security context.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 12,
+      "seed": 29,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.25,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.15,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 6.198,
+      "score": {
+        "total_score": 100.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [
+          "vulnerability"
+        ],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [
+          "vulnerability"
+        ],
+        "confidence": "high",
+        "keywords": [
+          "emergency update",
+          "zero-day flaw"
+        ],
+        "summary": "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.",
+        "rationale": "The content discusses a zero-day vulnerability found by researchers and the subsequent emergency update to address it.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\"],\n  \"tags\": [\"vulnerability\", \"zero-day flaw\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"emergency update\", \"zero-day flaw\"],\n  \"summary\": \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\",\n  \"rationale\": \"The content discusses a zero-day vulnerability found by researchers and the subsequent emergency update to address it.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 1,
+      "seed": 0,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.0,
+        "top_p": 0.0,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.0,
+        "xtc_threshold": 0.0
+      },
+      "elapsed_seconds": 6.089,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "emergency update",
+          "zero-day flaw",
+          "customer edge gateways"
+        ],
+        "summary": "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.",
+        "rationale": "The content discusses a zero-day flaw in a security context, which is a specific type of vulnerability.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\", \"vulnerability\"],\n  \"tags\": [\"zero-day flaw\", \"customer edge gateways\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"emergency update\", \"zero-day flaw\", \"customer edge gateways\"],\n  \"summary\": \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\",\n  \"rationale\": \"The content discusses a zero-day flaw in a security context, which is a specific type of vulnerability.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 4,
+      "seed": 17,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.15,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.35,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 5.63,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "zero-day flaw"
+        ],
+        "summary": "An emergency security update was released after a zero-day flaw was discovered.",
+        "rationale": "The content mentions a zero-day flaw that allows attackers to run code, which is a cybersecurity incident.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw"
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\n    \"security\"\n  ],\n  \"tags\": [\n    \"zero-day flaw\"\n  ],\n  \"confidence\": \"high\",\n  \"keywords\": [\n    \"zero-day flaw\"\n  ],\n  \"summary\": \"An emergency security update was released after a zero-day flaw was discovered.\",\n  \"rationale\": \"The content mentions a zero-day flaw that allows attackers to run code, which is a cybersecurity incident.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 2,
+      "seed": 17,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.15,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.15,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 5.717,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "zero-day flaw"
+        ],
+        "summary": "An emergency update was shipped due to a zero-day flaw found by researchers.",
+        "rationale": "Engineers shipped an emergency update after researchers discovered a zero-day flaw that could allow attackers to run code on customer edge gateways.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\n    \"security\"\n  ],\n  \"tags\": [\n    \"zero-day flaw\"\n  ],\n  \"confidence\": \"high\",\n  \"keywords\": [\n    \"zero-day flaw\"\n  ],\n  \"summary\": \"An emergency update was shipped due to a zero-day flaw found by researchers.\",\n  \"rationale\": \"Engineers shipped an emergency update after researchers discovered a zero-day flaw that could allow attackers to run code on customer edge gateways.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 3,
+      "seed": 17,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.15,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.25,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 5.755,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "zero-day flaw"
+        ],
+        "summary": "An emergency security update was deployed after a zero-day flaw was discovered.",
+        "rationale": "The content discusses a zero-day flaw, a significant security vulnerability, which required an emergency update.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\n    \"security\"\n  ],\n  \"tags\": [\n    \"zero-day flaw\"\n  ],\n  \"confidence\": \"high\",\n  \"keywords\": [\n    \"zero-day flaw\"\n  ],\n  \"summary\": \"An emergency security update was deployed after a zero-day flaw was discovered.\",\n  \"rationale\": \"The content discusses a zero-day flaw, a significant security vulnerability, which required an emergency update.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 3,
+      "seed": 7,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.15,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.25,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 5.863,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "emergency update",
+          "zero-day flaw",
+          "customer edge gateways"
+        ],
+        "summary": "Engineers deployed an emergency update after finding a zero-day vulnerability.",
+        "rationale": "The content discusses a zero-day flaw found in customer edge gateways, which required an emergency update.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\", \"vulnerability\"],\n  \"tags\": [\"zero-day flaw\", \"customer edge gateways\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"emergency update\", \"zero-day flaw\", \"customer edge gateways\"],\n  \"summary\": \"Engineers deployed an emergency update after finding a zero-day vulnerability.\",\n  \"rationale\": \"The content discusses a zero-day flaw found in customer edge gateways, which required an emergency update.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 4,
+      "seed": 7,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.15,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.35,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 5.929,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "emergency update",
+          "zero-day flaw",
+          "customer edge gateways"
+        ],
+        "summary": "Engineers deployed an emergency update after finding a zero-day vulnerability.",
+        "rationale": "The content discusses a zero-day flaw found in customer edge gateways, which required an emergency update.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\", \"vulnerability\"],\n  \"tags\": [\"zero-day flaw\", \"customer edge gateways\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"emergency update\", \"zero-day flaw\", \"customer edge gateways\"],\n  \"summary\": \"Engineers deployed an emergency update after finding a zero-day vulnerability.\",\n  \"rationale\": \"The content discusses a zero-day flaw found in customer edge gateways, which required an emergency update.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 2,
+      "seed": 7,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.15,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.15,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 6.078,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "emergency update",
+          "zero-day flaw",
+          "customer edge gateways"
+        ],
+        "summary": "Engineers shipped an emergency update after a zero-day flaw in customer edge gateways was discovered.",
+        "rationale": "The content discusses a security vulnerability in customer edge gateways that required an emergency update.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\", \"vulnerability\"],\n  \"tags\": [\"zero-day flaw\", \"customer edge gateways\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"emergency update\", \"zero-day flaw\", \"customer edge gateways\"],\n  \"summary\": \"Engineers shipped an emergency update after a zero-day flaw in customer edge gateways was discovered.\",\n  \"rationale\": \"The content discusses a security vulnerability in customer edge gateways that required an emergency update.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 5,
+      "seed": 17,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.2,
+        "top_p": 0.85,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.25,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 5.924,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "emergency update",
+          "zero-day flaw",
+          "customer edge gateways"
+        ],
+        "summary": "Engineers shipped an emergency update after researchers found a zero-day flaw in customer edge gateways.",
+        "rationale": "Engineers shipped an emergency update due to a zero-day flaw found in customer edge gateways.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\", \"vulnerability\"],\n  \"tags\": [\"zero-day flaw\", \"customer edge gateways\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"emergency update\", \"zero-day flaw\", \"customer edge gateways\"],\n  \"summary\": \"Engineers shipped an emergency update after researchers found a zero-day flaw in customer edge gateways.\",\n  \"rationale\": \"Engineers shipped an emergency update due to a zero-day flaw found in customer edge gateways.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 5,
+      "seed": 7,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.2,
+        "top_p": 0.85,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.25,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 5.931,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "zero-day",
+          "security flaw"
+        ],
+        "summary": "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.",
+        "rationale": "The content discusses a zero-day flaw in the system, which requires an emergency update.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\", \"zero-day\"],\n  \"tags\": [\"update\", \"security flaw\", \"zero-day\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"zero-day\", \"security flaw\"],\n  \"summary\": \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\",\n  \"rationale\": \"The content discusses a zero-day flaw in the system, which requires an emergency update.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 6,
+      "seed": 17,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.15,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 5.72,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "zero-day flaw"
+        ],
+        "summary": "An emergency update was shipped due to a zero-day flaw found by researchers.",
+        "rationale": "Engineers shipped an emergency update after researchers discovered a zero-day flaw that could allow attackers to run code on customer edge gateways.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\n    \"security\"\n  ],\n  \"tags\": [\n    \"zero-day flaw\"\n  ],\n  \"confidence\": \"high\",\n  \"keywords\": [\n    \"zero-day flaw\"\n  ],\n  \"summary\": \"An emergency update was shipped due to a zero-day flaw found by researchers.\",\n  \"rationale\": \"Engineers shipped an emergency update after researchers discovered a zero-day flaw that could allow attackers to run code on customer edge gateways.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 8,
+      "seed": 17,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.25,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 5.741,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "zero-day flaw"
+        ],
+        "summary": "An emergency security update was deployed after a zero-day flaw was discovered.",
+        "rationale": "The content discusses a zero-day flaw, a significant security issue, and an emergency update.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\n    \"security\"\n  ],\n  \"tags\": [\n    \"zero-day flaw\"\n  ],\n  \"confidence\": \"high\",\n  \"keywords\": [\n    \"zero-day flaw\"\n  ],\n  \"summary\": \"An emergency security update was deployed after a zero-day flaw was discovered.\",\n  \"rationale\": \"The content discusses a zero-day flaw, a significant security issue, and an emergency update.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 7,
+      "seed": 17,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.25,
+        "xtc_threshold": 0.05
+      },
+      "elapsed_seconds": 5.813,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "zero-day flaw"
+        ],
+        "summary": "Researchers discovered a zero-day flaw that could allow attackers to run code on customer edge gateways.",
+        "rationale": "The content discusses a significant security issue that was discovered by researchers, necessitating an emergency update.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\n    \"security\"\n  ],\n  \"tags\": [\n    \"zero-day flaw\"\n  ],\n  \"confidence\": \"high\",\n  \"keywords\": [\n    \"zero-day flaw\"\n  ],\n  \"summary\": \"Researchers discovered a zero-day flaw that could allow attackers to run code on customer edge gateways.\",\n  \"rationale\": \"The content discusses a significant security issue that was discovered by researchers, necessitating an emergency update.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 8,
+      "seed": 7,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.25,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 5.862,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "emergency update",
+          "zero-day flaw",
+          "customer edge gateways"
+        ],
+        "summary": "Engineers deployed an emergency update after finding a zero-day vulnerability.",
+        "rationale": "The content discusses a zero-day flaw found in customer edge gateways, which required an emergency update.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\", \"vulnerability\"],\n  \"tags\": [\"zero-day flaw\", \"customer edge gateways\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"emergency update\", \"zero-day flaw\", \"customer edge gateways\"],\n  \"summary\": \"Engineers deployed an emergency update after finding a zero-day vulnerability.\",\n  \"rationale\": \"The content discusses a zero-day flaw found in customer edge gateways, which required an emergency update.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 6,
+      "seed": 7,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.15,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 5.902,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "emergency update",
+          "zero-day flaw",
+          "customer edge gateways"
+        ],
+        "summary": "Engineers shipped an emergency update after a zero-day flaw in customer edge gateways was discovered.",
+        "rationale": "The content discusses a security vulnerability in customer edge gateways that required an emergency update.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\", \"vulnerability\"],\n  \"tags\": [\"zero-day flaw\", \"customer edge gateways\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"emergency update\", \"zero-day flaw\", \"customer edge gateways\"],\n  \"summary\": \"Engineers shipped an emergency update after a zero-day flaw in customer edge gateways was discovered.\",\n  \"rationale\": \"The content discusses a security vulnerability in customer edge gateways that required an emergency update.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 10,
+      "seed": 17,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.35,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 5.91,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "zero-day flaw"
+        ],
+        "summary": "An emergency security update was released after a zero-day flaw was discovered.",
+        "rationale": "The content mentions a zero-day flaw that allows attackers to run code, which is a cybersecurity incident.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw"
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\n    \"security\"\n  ],\n  \"tags\": [\n    \"zero-day flaw\"\n  ],\n  \"confidence\": \"high\",\n  \"keywords\": [\n    \"zero-day flaw\"\n  ],\n  \"summary\": \"An emergency security update was released after a zero-day flaw was discovered.\",\n  \"rationale\": \"The content mentions a zero-day flaw that allows attackers to run code, which is a cybersecurity incident.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 9,
+      "seed": 17,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.25,
+        "xtc_threshold": 0.15
+      },
+      "elapsed_seconds": 5.929,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "emergency update",
+          "zero-day flaw",
+          "customer edge gateways"
+        ],
+        "summary": "Engineers shipped an emergency update after researchers found a zero-day flaw in customer edge gateways.",
+        "rationale": "Engineers shipped an emergency update due to a zero-day flaw found in customer edge gateways.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\", \"vulnerability\"],\n  \"tags\": [\"zero-day flaw\", \"customer edge gateways\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"emergency update\", \"zero-day flaw\", \"customer edge gateways\"],\n  \"summary\": \"Engineers shipped an emergency update after researchers found a zero-day flaw in customer edge gateways.\",\n  \"rationale\": \"Engineers shipped an emergency update due to a zero-day flaw found in customer edge gateways.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 7,
+      "seed": 7,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.25,
+        "xtc_threshold": 0.05
+      },
+      "elapsed_seconds": 5.964,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "zero-day",
+          "security flaw"
+        ],
+        "summary": "Engineers shipped an emergency update after researchers found a zero-day flaw in the gateway.",
+        "rationale": "The content discusses an emergency update shipped after the discovery of a zero-day flaw that could allow attackers to run code on customer edge gateways.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\", \"zero-day\"],\n  \"tags\": [\"update\", \"security flaw\", \"zero-day\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"zero-day\", \"security flaw\"],\n  \"summary\": \"Engineers shipped an emergency update after researchers found a zero-day flaw in the gateway.\",\n  \"rationale\": \"The content discusses an emergency update shipped after the discovery of a zero-day flaw that could allow attackers to run code on customer edge gateways.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 9,
+      "seed": 7,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.25,
+        "xtc_threshold": 0.15
+      },
+      "elapsed_seconds": 6.007,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "emergency update",
+          "zero-day flaw",
+          "customer edge gateways"
+        ],
+        "summary": "Engineers released a zero-day update after discovering a flaw that allows attackers to run code on customer edge gateways.",
+        "rationale": "The content discusses an emergency update and a zero-day flaw that affects customer edge gateways.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\", \"vulnerability\"],\n  \"tags\": [\"zero-day flaw\", \"customer edge gateways\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"emergency update\", \"zero-day flaw\", \"customer edge gateways\"],\n  \"summary\": \"Engineers released a zero-day update after discovering a flaw that allows attackers to run code on customer edge gateways.\",\n  \"rationale\": \"The content discusses an emergency update and a zero-day flaw that affects customer edge gateways.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 10,
+      "seed": 7,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.35,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 6.174,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "emergency update",
+          "zero-day flaw",
+          "customer edge gateways"
+        ],
+        "summary": "Engineers deployed an emergency update after finding a zero-day vulnerability.",
+        "rationale": "The content discusses a zero-day flaw found in customer edge gateways, which required an emergency update.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\", \"vulnerability\"],\n  \"tags\": [\"zero-day flaw\", \"customer edge gateways\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"emergency update\", \"zero-day flaw\", \"customer edge gateways\"],\n  \"summary\": \"Engineers deployed an emergency update after finding a zero-day vulnerability.\",\n  \"rationale\": \"The content discusses a zero-day flaw found in customer edge gateways, which required an emergency update.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 11,
+      "seed": 17,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.2,
+        "top_p": 0.95,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.25,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 6.161,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "zero-day flaw"
+        ],
+        "summary": "An emergency security update was deployed after a zero-day flaw was discovered.",
+        "rationale": "The content discusses a zero-day flaw, a significant security issue, and an emergency update.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\n    \"security\"\n  ],\n  \"tags\": [\n    \"zero-day flaw\"\n  ],\n  \"confidence\": \"high\",\n  \"keywords\": [\n    \"zero-day flaw\"\n  ],\n  \"summary\": \"An emergency security update was deployed after a zero-day flaw was discovered.\",\n  \"rationale\": \"The content discusses a zero-day flaw, a significant security issue, and an emergency update.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 11,
+      "seed": 7,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.2,
+        "top_p": 0.95,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.25,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 6.369,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "emergency update",
+          "zero-day flaw",
+          "customer edge gateways"
+        ],
+        "summary": "Engineers deployed an emergency update after finding a zero-day vulnerability.",
+        "rationale": "The content discusses a zero-day flaw found in customer edge gateways, which required an emergency update.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\", \"vulnerability\"],\n  \"tags\": [\"zero-day flaw\", \"customer edge gateways\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"emergency update\", \"zero-day flaw\", \"customer edge gateways\"],\n  \"summary\": \"Engineers deployed an emergency update after finding a zero-day vulnerability.\",\n  \"rationale\": \"The content discusses a zero-day flaw found in customer edge gateways, which required an emergency update.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 14,
+      "seed": 17,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.25,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.35,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 5.995,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "zero-day flaw"
+        ],
+        "summary": "An emergency security update was released after a zero-day flaw was discovered.",
+        "rationale": "The content mentions a zero-day flaw that allows attackers to run code, which is a cybersecurity incident.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw"
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\n    \"security\"\n  ],\n  \"tags\": [\n    \"zero-day flaw\"\n  ],\n  \"confidence\": \"high\",\n  \"keywords\": [\n    \"zero-day flaw\"\n  ],\n  \"summary\": \"An emergency security update was released after a zero-day flaw was discovered.\",\n  \"rationale\": \"The content mentions a zero-day flaw that allows attackers to run code, which is a cybersecurity incident.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 13,
+      "seed": 17,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.25,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.25,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 6.105,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "zero-day flaw"
+        ],
+        "summary": "An emergency security update was deployed after a zero-day flaw was discovered.",
+        "rationale": "The content discusses a zero-day flaw, a significant security issue, and an emergency update.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\n    \"security\"\n  ],\n  \"tags\": [\n    \"zero-day flaw\"\n  ],\n  \"confidence\": \"high\",\n  \"keywords\": [\n    \"zero-day flaw\"\n  ],\n  \"summary\": \"An emergency security update was deployed after a zero-day flaw was discovered.\",\n  \"rationale\": \"The content discusses a zero-day flaw, a significant security issue, and an emergency update.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 12,
+      "seed": 17,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.25,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.15,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 6.108,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "zero-day flaw"
+        ],
+        "summary": "An emergency update was shipped due to a zero-day flaw found in customer edge gateways.",
+        "rationale": "The content clearly mentions a zero-day flaw, which is a security term.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\n    \"security\"\n  ],\n  \"tags\": [\n    \"zero-day flaw\"\n  ],\n  \"confidence\": \"high\",\n  \"keywords\": [\n    \"zero-day flaw\"\n  ],\n  \"summary\": \"An emergency update was shipped due to a zero-day flaw found in customer edge gateways.\",\n  \"rationale\": \"The content clearly mentions a zero-day flaw, which is a security term.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 14,
+      "seed": 7,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.25,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.35,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 6.197,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "emergency update",
+          "zero-day flaw",
+          "customer edge gateways"
+        ],
+        "summary": "Engineers deployed an emergency update after finding a zero-day vulnerability.",
+        "rationale": "The content discusses a zero-day flaw found in customer edge gateways, which required an emergency update.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\", \"vulnerability\"],\n  \"tags\": [\"zero-day flaw\", \"customer edge gateways\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"emergency update\", \"zero-day flaw\", \"customer edge gateways\"],\n  \"summary\": \"Engineers deployed an emergency update after finding a zero-day vulnerability.\",\n  \"rationale\": \"The content discusses a zero-day flaw found in customer edge gateways, which required an emergency update.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 13,
+      "seed": 7,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.25,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.25,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 6.243,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "emergency update",
+          "zero-day flaw",
+          "customer edge gateways"
+        ],
+        "summary": "Engineers deployed an emergency update after finding a zero-day vulnerability.",
+        "rationale": "The content discusses a zero-day flaw found in customer edge gateways, which required an emergency update.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\", \"vulnerability\"],\n  \"tags\": [\"zero-day flaw\", \"customer edge gateways\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"emergency update\", \"zero-day flaw\", \"customer edge gateways\"],\n  \"summary\": \"Engineers deployed an emergency update after finding a zero-day vulnerability.\",\n  \"rationale\": \"The content discusses a zero-day flaw found in customer edge gateways, which required an emergency update.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    },
+    {
+      "combo_index": 12,
+      "seed": 7,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.25,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.15,
+        "xtc_threshold": 0.1
+      },
+      "elapsed_seconds": 6.3,
+      "score": {
+        "total_score": 60.0,
+        "matched_labels": [
+          "security"
+        ],
+        "matched_tags": [],
+        "matched_keywords": [
+          "zero-day flaw"
+        ]
+      },
+      "result": {
+        "id": "security-synonym-1",
+        "labels": [
+          "security"
+        ],
+        "tags": [],
+        "confidence": "high",
+        "keywords": [
+          "emergency update",
+          "zero-day flaw",
+          "customer edge gateways"
+        ],
+        "summary": "Engineers shipped an emergency update after a zero-day flaw in customer edge gateways was discovered.",
+        "rationale": "The content discusses a security vulnerability in customer edge gateways that required an emergency update.",
+        "evidence": [
+          "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+        ]
+      },
+      "raw_response": "```json\n{\n  \"labels\": [\"security\", \"vulnerability\"],\n  \"tags\": [\"zero-day flaw\", \"customer edge gateways\"],\n  \"confidence\": \"high\",\n  \"keywords\": [\"emergency update\", \"zero-day flaw\", \"customer edge gateways\"],\n  \"summary\": \"Engineers shipped an emergency update after a zero-day flaw in customer edge gateways was discovered.\",\n  \"rationale\": \"The content discusses a security vulnerability in customer edge gateways that required an emergency update.\",\n  \"evidence\": [\n    \"Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways.\"\n  ]\n}\n```"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "security-synonym-vulnerability-recall",
+  "criteria_file": "/Users/mh/Projects/bitnet_usecase/testdata/criteria-multilabel.json",
+  "batch_file": "/Users/mh/Projects/bitnet_usecase/testdata/limit-cases.jsonl",
+  "item_id": "security-synonym-1",
+  "expected_labels": ["security"],
+  "expected_tags": ["vulnerability"],
+  "expected_keywords": ["zero-day flaw"],
+  "seeds": [7, 17, 29],
+  "grid": {
+    "max_tokens": [192, 256],
+    "temperature": [0.0, 0.2, 0.4],
+    "top_p": [0.0, 0.9],
+    "min_p": [0.0],
+    "top_k": [0]
+  }
+}

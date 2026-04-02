@@ -1,0 +1,38 @@
+{
+  "id": "security-synonym-1",
+  "labels": [
+    "security"
+  ],
+  "tags": [
+    "vulnerability"
+  ],
+  "confidence": "high",
+  "keywords": [
+    "zero-day flaw",
+    "emergency update",
+    "customer edge gateways"
+  ],
+  "summary": "Engineers shipped an emergency update after a zero-day flaw was discovered.",
+  "rationale": "The content describes a cybersecurity incident involving a zero-day flaw.",
+  "evidence": [
+    "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+  ],
+  "sample_count": 3,
+  "sample_seeds": [
+    7,
+    17,
+    29
+  ],
+  "aggregation": "union",
+  "label_votes": {
+    "security": 3
+  },
+  "tag_votes": {
+    "vulnerability": 1
+  },
+  "keyword_votes": {
+    "customer edge gateways": 1,
+    "emergency update": 2,
+    "zero-day flaw": 3
+  }
+}

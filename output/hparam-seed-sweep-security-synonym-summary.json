@@ -1,0 +1,209 @@
+{
+  "source_file": "/Users/mh/Projects/bitnet_usecase/output/hparam-seed-sweep-security-synonym.json",
+  "test_name": "security-synonym-seed-sweep",
+  "overall": {
+    "num_param_combos": 5,
+    "num_runs": 60,
+    "baseline_reference": {
+      "deterministic_mode_score": 60.0,
+      "deterministic_exact_tag_hits": 0
+    }
+  },
+  "recommended_preset": {
+    "rationale": "Best exact-tag hit rate with zero parse failures in this sweep.",
+    "params": {
+      "max_tokens": 256,
+      "temperature": 0.15,
+      "top_p": 0.9,
+      "min_p": 0.0,
+      "min_tokens_to_keep": 1,
+      "top_k": 0,
+      "xtc_probability": 0.15,
+      "xtc_threshold": 0.1
+    },
+    "tag_hit_rate": 0.5833,
+    "parse_failure_rate": 0.0,
+    "avg_score": 83.33,
+    "hit_seeds": [
+      3,
+      5,
+      9,
+      13,
+      23,
+      29,
+      37
+    ]
+  },
+  "combo_summaries": [
+    {
+      "combo_index": 1,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.15,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.15,
+        "xtc_threshold": 0.1
+      },
+      "total_runs": 12,
+      "perfect_hits": 7,
+      "tag_hits": 7,
+      "keyword_hits": 12,
+      "parse_failures": 0,
+      "avg_score": 83.33,
+      "tag_hit_rate": 0.5833,
+      "keyword_hit_rate": 1.0,
+      "parse_failure_rate": 0.0,
+      "hit_seeds": [
+        3,
+        5,
+        9,
+        13,
+        23,
+        29,
+        37
+      ],
+      "failed_seeds": []
+    },
+    {
+      "combo_index": 2,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.15,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.25,
+        "xtc_threshold": 0.1
+      },
+      "total_runs": 12,
+      "perfect_hits": 4,
+      "tag_hits": 4,
+      "keyword_hits": 11,
+      "parse_failures": 1,
+      "avg_score": 68.33,
+      "tag_hit_rate": 0.3333,
+      "keyword_hit_rate": 0.9167,
+      "parse_failure_rate": 0.0833,
+      "hit_seeds": [
+        3,
+        23,
+        29,
+        37
+      ],
+      "failed_seeds": [
+        9
+      ]
+    },
+    {
+      "combo_index": 3,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.2,
+        "top_p": 0.85,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.25,
+        "xtc_threshold": 0.1
+      },
+      "total_runs": 12,
+      "perfect_hits": 2,
+      "tag_hits": 2,
+      "keyword_hits": 11,
+      "parse_failures": 0,
+      "avg_score": 66.67,
+      "tag_hit_rate": 0.1667,
+      "keyword_hit_rate": 0.9167,
+      "parse_failure_rate": 0.0,
+      "hit_seeds": [
+        9,
+        29
+      ],
+      "failed_seeds": []
+    },
+    {
+      "combo_index": 4,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.25,
+        "xtc_threshold": 0.1
+      },
+      "total_runs": 12,
+      "perfect_hits": 3,
+      "tag_hits": 3,
+      "keyword_hits": 10,
+      "parse_failures": 2,
+      "avg_score": 60.0,
+      "tag_hit_rate": 0.25,
+      "keyword_hit_rate": 0.8333,
+      "parse_failure_rate": 0.1667,
+      "hit_seeds": [
+        3,
+        23,
+        29
+      ],
+      "failed_seeds": [
+        9,
+        37
+      ]
+    },
+    {
+      "combo_index": 5,
+      "params": {
+        "max_tokens": 256,
+        "temperature": 0.25,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "min_tokens_to_keep": 1,
+        "top_k": 0,
+        "xtc_probability": 0.25,
+        "xtc_threshold": 0.1
+      },
+      "total_runs": 12,
+      "perfect_hits": 3,
+      "tag_hits": 3,
+      "keyword_hits": 10,
+      "parse_failures": 2,
+      "avg_score": 60.0,
+      "tag_hit_rate": 0.25,
+      "keyword_hit_rate": 0.8333,
+      "parse_failure_rate": 0.1667,
+      "hit_seeds": [
+        3,
+        23,
+        29
+      ],
+      "failed_seeds": [
+        9,
+        37
+      ]
+    }
+  ],
+  "seed_success_counts": {
+    "3": 4,
+    "5": 1,
+    "9": 2,
+    "13": 1,
+    "23": 4,
+    "29": 5,
+    "37": 2
+  },
+  "seed_failure_counts": {
+    "9": 3,
+    "37": 2
+  },
+  "conclusion": {
+    "main_finding": "The best preset was temperature=0.15, top_p=0.9, xtc_probability=0.15, xtc_threshold=0.1. It hit the exact vulnerability tag in 7/12 runs with no parse failures.",
+    "secondary_finding": "Higher xtc_probability or higher temperature reduced hit rate and introduced parse failures on this case.",
+    "operational_guidance": "Use deterministic decoding for baseline mode. For recall mode, use the recommended XTC preset with multi-sample union aggregation."
+  }
+}

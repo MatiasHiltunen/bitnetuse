@@ -1,0 +1,47 @@
+{
+  "name": "security-synonym-seed-sweep",
+  "criteria_file": "/Users/mh/Projects/bitnet_usecase/testdata/criteria-multilabel.json",
+  "batch_file": "/Users/mh/Projects/bitnet_usecase/testdata/limit-cases.jsonl",
+  "item_id": "security-synonym-1",
+  "expected_labels": ["security"],
+  "expected_tags": ["vulnerability"],
+  "expected_keywords": ["zero-day flaw"],
+  "seeds": [3, 5, 7, 9, 11, 13, 17, 19, 23, 29, 31, 37],
+  "param_sets": [
+    {
+      "max_tokens": 256,
+      "temperature": 0.15,
+      "top_p": 0.9,
+      "xtc_probability": 0.15,
+      "xtc_threshold": 0.1
+    },
+    {
+      "max_tokens": 256,
+      "temperature": 0.15,
+      "top_p": 0.9,
+      "xtc_probability": 0.25,
+      "xtc_threshold": 0.1
+    },
+    {
+      "max_tokens": 256,
+      "temperature": 0.2,
+      "top_p": 0.85,
+      "xtc_probability": 0.25,
+      "xtc_threshold": 0.1
+    },
+    {
+      "max_tokens": 256,
+      "temperature": 0.2,
+      "top_p": 0.9,
+      "xtc_probability": 0.25,
+      "xtc_threshold": 0.1
+    },
+    {
+      "max_tokens": 256,
+      "temperature": 0.25,
+      "top_p": 0.9,
+      "xtc_probability": 0.25,
+      "xtc_threshold": 0.1
+    }
+  ]
+}

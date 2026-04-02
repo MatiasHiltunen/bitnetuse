@@ -1,0 +1,46 @@
+{
+  "id": "finance-1",
+  "labels": [
+    "finance"
+  ],
+  "tags": [
+    "earnings",
+    "guidance"
+  ],
+  "confidence": "high",
+  "keywords": [
+    "acme",
+    "quarterly revenue",
+    "earnings",
+    "earnings per share",
+    "beat analyst estimates",
+    "analyst estimates"
+  ],
+  "summary": "Acme increased full-year earnings per share after strong quarterly revenue growth.",
+  "rationale": "The content specifically mentions 'earnings per share' and 'BEAT analyst estimates', indicating financial performance.",
+  "evidence": [
+    "Acme raised its full-year guidance after quarterly revenue grew 18% and earnings per share beat analyst estimates."
+  ],
+  "sample_count": 3,
+  "sample_seeds": [
+    7,
+    17,
+    29
+  ],
+  "aggregation": "union",
+  "label_votes": {
+    "finance": 3
+  },
+  "tag_votes": {
+    "earnings": 3,
+    "guidance": 2
+  },
+  "keyword_votes": {
+    "acme": 3,
+    "analyst estimates": 1,
+    "beat analyst estimates": 2,
+    "earnings": 2,
+    "earnings per share": 2,
+    "quarterly revenue": 3
+  }
+}

@@ -1,0 +1,180 @@
+[
+  {
+    "id": "mixed-domain-1",
+    "labels": [
+      "sports"
+    ],
+    "tags": [
+      "match-preview",
+      "injury"
+    ],
+    "confidence": "high",
+    "keywords": [
+      "calf injury",
+      "derby",
+      "lineup",
+      "sponsorship revenue",
+      "manager",
+      "sponsorship"
+    ],
+    "summary": "The club reported record sponsorship revenue but will miss a derby due to a calf injury.",
+    "rationale": "The content discusses a sports event (derby match) and an injury affecting a key player.",
+    "evidence": [
+      "The club posted record sponsorship revenue on Tuesday.",
+      "Its captain will miss Saturday's derby with a calf injury."
+    ],
+    "sample_count": 5,
+    "sample_seeds": [
+      3,
+      5,
+      13,
+      23,
+      29
+    ],
+    "aggregation": "union",
+    "label_votes": {
+      "general": 1,
+      "sports": 4
+    },
+    "tag_votes": {
+      "injury": 3,
+      "match-preview": 4
+    },
+    "keyword_votes": {
+      "calf injury": 5,
+      "derby": 4,
+      "lineup": 4,
+      "manager": 1,
+      "record sponsorship revenue": 1,
+      "sponsoring revenue": 1,
+      "sponsorship": 1,
+      "sponsorship revenue": 2
+    }
+  },
+  {
+    "id": "security-synonym-1",
+    "labels": [
+      "security"
+    ],
+    "tags": [
+      "vulnerability"
+    ],
+    "confidence": "high",
+    "keywords": [
+      "zero-day flaw",
+      "customer edge gateways",
+      "attackers",
+      "emergency update"
+    ],
+    "summary": "Engineers shipped an emergency update after researchers found a zero-day flaw.",
+    "rationale": "The content discusses a zero-day flaw, which is a type of vulnerability.",
+    "evidence": [
+      "Engineers shipped an emergency update after researchers found a zero-day flaw that could let attackers run code on customer edge gateways."
+    ],
+    "sample_count": 5,
+    "sample_seeds": [
+      3,
+      5,
+      13,
+      23,
+      29
+    ],
+    "aggregation": "union",
+    "label_votes": {
+      "security": 5
+    },
+    "tag_votes": {
+      "vulnerability": 5
+    },
+    "keyword_votes": {
+      "attackers": 3,
+      "customer edge gateways": 4,
+      "emergency update": 2,
+      "zero-day flaw": 5
+    }
+  },
+  {
+    "id": "finance-abstract-1",
+    "labels": [
+      "finance"
+    ],
+    "tags": [
+      "earnings",
+      "guidance"
+    ],
+    "confidence": "high",
+    "keywords": [
+      "margin improvement",
+      "share repurchase plan",
+      "next quarter",
+      "share repurchase"
+    ],
+    "summary": "The board expanded its share repurchase plan and projected margin improvement for next quarter.",
+    "rationale": "The content discusses financial decisions and projections related to the company's performance.",
+    "evidence": [
+      "The board expanded its share repurchase plan and projected margin improvement for next quarter."
+    ],
+    "sample_count": 5,
+    "sample_seeds": [
+      3,
+      5,
+      13,
+      23,
+      29
+    ],
+    "aggregation": "union",
+    "label_votes": {
+      "finance": 5
+    },
+    "tag_votes": {
+      "earnings": 5,
+      "guidance": 3
+    },
+    "keyword_votes": {
+      "margin improvement": 4,
+      "next quarter": 3,
+      "share repurchase": 1,
+      "share repurchase plan": 4
+    }
+  },
+  {
+    "id": "security-noisy-1",
+    "labels": [
+      "security"
+    ],
+    "tags": [
+      "vulnerability"
+    ],
+    "confidence": "high",
+    "keywords": [
+      "internal systems",
+      "exposed customer token",
+      "overnight patch rollout"
+    ],
+    "summary": "Company disclosed an exposed customer token used to access internal systems, leading to a patch rollout.",
+    "rationale": "The content mentions an exposed customer token used to access internal systems, which indicates a security vulnerability.",
+    "evidence": [
+      "During the town hall the company discussed cafeteria changes, office parking, and volunteer events before admitting that an exposed customer token had been used to access internal systems, prompting an overnight patch rollout."
+    ],
+    "sample_count": 5,
+    "sample_seeds": [
+      3,
+      5,
+      13,
+      23,
+      29
+    ],
+    "aggregation": "union",
+    "label_votes": {
+      "security": 5
+    },
+    "tag_votes": {
+      "vulnerability": 5
+    },
+    "keyword_votes": {
+      "exposed customer token": 5,
+      "internal systems": 5,
+      "overnight patch rollout": 2
+    }
+  }
+]

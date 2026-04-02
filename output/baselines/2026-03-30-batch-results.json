@@ -1,0 +1,65 @@
+[
+  {
+    "id": "finance-1",
+    "labels": [
+      "finance"
+    ],
+    "tags": [
+      "earnings",
+      "guidance"
+    ],
+    "confidence": "high",
+    "keywords": [
+      "acme",
+      "quarterly revenue",
+      "earnings per share",
+      "beat analyst estimates"
+    ],
+    "summary": "Acme raised its full-year guidance after quarterly revenue grew 18% and earnings per share beat analyst estimates.",
+    "rationale": "Acme raised its full-year guidance after a significant increase in quarterly revenue and earnings per share.",
+    "evidence": [
+      "Acme raised its full-year guidance after quarterly revenue grew 18% and earnings per share beat analyst estimates."
+    ]
+  },
+  {
+    "id": "sports-1",
+    "labels": [
+      "sports"
+    ],
+    "tags": [
+      "match-preview",
+      "injury"
+    ],
+    "confidence": "high",
+    "keywords": [
+      "match",
+      "injury"
+    ],
+    "summary": "The striker will miss Saturday's match due to a hamstring injury.",
+    "rationale": "The content clearly mentions a match and a hamstring injury.",
+    "evidence": [
+      "The striker will miss Saturday's match with a hamstring injury."
+    ]
+  },
+  {
+    "id": "security-1",
+    "labels": [
+      "security"
+    ],
+    "tags": [
+      "vulnerability",
+      "breach"
+    ],
+    "confidence": "high",
+    "keywords": [
+      "emergency patch",
+      "remote code execution",
+      "customer data breach"
+    ],
+    "summary": "The vendor released an emergency patch after a remote code execution vulnerability was disclosed.",
+    "rationale": "The content mentions a vulnerability and a breach, both of which are security-related.",
+    "evidence": [
+      "The vendor released an emergency patch after researchers disclosed a remote code execution vulnerability tied to a customer data breach."
+    ]
+  }
+]
